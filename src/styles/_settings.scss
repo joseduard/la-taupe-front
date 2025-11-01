@@ -1,0 +1,49 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,400;0,700;1,400;1,700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Lalezar&family=Lobster&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Staatliches&display=swap');
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  border: none;
+  &:focus {
+    outline: none;
+  }
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+$font-1: 'Roboto', sans-serif;
+$font-2: 'Staatliches';
+
+$color-white: #ffffff;
+$color-1: #ff644f;
+$color-2: #1b2127;
+$color-3: #13161a;
+$color-4: #3eedc3;
+$shadow-1: 0px 1px 5px rgba(0, 0, 0, 0.25);
+$shadow-2: rgba(50, 50, 93, 0.25) 0px 13px 27px -20px,
+  rgba(0, 0, 0, 0.3) 0px 8px 16px -8px;
+$shadow-3: rgba(0, 0, 0, 0.3) 0px -19px 38px, rgba(0, 0, 0, 0.22) 0px 15px 12px;
+$gradient-1: linear-gradient(200deg, white 0%, #e0e9e6 100%);
+$gradient-2: linear-gradient(to right, #ffffff, #ffffff);
+
+$radius-1: 5px;
+$radius-2: 30px;
+
+$margin-1: 0.5rem;
+$margin-2: 1rem;
+$margin-3: 1.5rem;
+
+body {
+  background: url('../assets/cocktail-background2.jpg');
+  // background: $gradient-1;
+  background-attachment: fixed;
+  background-size: cover;
+  font-family: $font-1;
+  color: $color-2;
+  padding-bottom: 100px;
+}

@@ -1,0 +1,102 @@
+.EstablishmentCard {
+  position: relative;
+  min-height: 220px;
+  display: flex;
+  width: 100%;
+  overflow: hidden;
+  background: $gradient-2;
+  box-shadow: $shadow-2;
+
+  border: 2px solid white;
+
+  // border-top: 5px solid white;
+
+  &__background {
+    // z-index: -1;
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+
+    img {
+      width: 100%;
+      height: 100%;
+      object-position: center;
+      object-fit: cover;
+      width: 100%;
+      opacity: 0.15;
+      filter: blur(3px);
+    }
+  }
+
+  &__picture {
+    width: 35%;
+    position: relative;
+
+    img {
+      position: absolute;
+      top: 0;
+      left: 0;
+      bottom: 0;
+      right: 0;
+      width: 100%;
+      height: 100%;
+      object-position: center;
+      object-fit: cover;
+    }
+  }
+
+  &__desc {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding-top: 0.3rem;
+
+    width: 65%;
+    position: relative;
+  }
+
+  &__desc--title {
+    font-family: $font-2;
+    text-shadow: $shadow-2;
+    font-size: 1.6rem;
+    color: $color-3;
+    text-align: left;
+    padding-left: 0.5rem;
+  }
+
+  &__desc--infos {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    padding-left: 0.5rem;
+    font-weight: bold;
+    text-align: left;
+    font-size: 0.8rem;
+
+    .item {
+      margin-bottom: 10px;
+      margin-right: $margin-1;
+      display: flex;
+      align-items: center;
+      color: $color-3;
+
+      svg {
+        color: white;
+        background: $color-3;
+        box-shadow: $shadow-1;
+        border-radius: 50%;
+        width: 20px;
+        height: 20px;
+        margin-right: 5px;
+      }
+    }
+  }
+
+  .IconButton {
+    position: absolute;
+    top: -10px;
+    left: 5px;
+  }
+}

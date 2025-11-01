@@ -1,0 +1,23 @@
+.TagSelector {
+  &__selectedTags {
+    width: 100%;
+    border: 1px solid #1b2127;
+    background-color: #fff;
+    border-radius: 5px;
+    min-height: 150px;
+    margin-bottom: $margin-3;
+
+    padding: 1rem;
+    display: flex;
+    flex-wrap: wrap;
+    align-content: flex-start;
+  }
+
+  &__unSelectedTags {
+    width: 100%;
+    border-radius: 5px;
+    padding: 1rem;
+    display: flex;
+    flex-wrap: wrap;
+  }
+}

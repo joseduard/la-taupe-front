@@ -1,0 +1,9 @@
+.Header {
+  background: white;
+  box-shadow: $shadow-2;
+  border-radius: 10px 10px 0 0;
+  .logo {
+    max-width: 200px;
+    margin: $margin-1;
+  }
+}

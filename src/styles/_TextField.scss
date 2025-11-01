@@ -1,0 +1,10 @@
+.form-input {
+    border: 1px solid $color-3;
+    border-radius: 5px;
+    padding: 0.5rem 1rem;
+    font-size: 1.2rem;
+
+    &:hover {
+      border: 1px solid $color-1;
+    }
+  }

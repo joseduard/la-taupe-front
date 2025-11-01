@@ -1,0 +1,128 @@
+.EstablishmentPage {
+  padding: 0.3rem;
+  max-width: 800px;
+  margin: 0 auto;
+  text-align: center;
+
+  &__title {
+    text-shadow: $shadow-2;
+    font-family: $font-2;
+    font-size: 2.5rem;
+    text-shadow: $shadow-1;
+    color: white;
+    text-align: center;
+    background: $color-4;
+    box-shadow: $shadow-2;
+    border-radius: 0 0 10px 10px;
+  }
+
+  &__info {
+    display: flex;
+    max-width: 400px;
+    flex-direction: column;
+    align-items: space-between;
+    border-radius: 10px;
+    text-shadow: none;
+
+    margin: 0 auto;
+    &--container {
+      display: flex;
+      justify-content: center;
+    }
+    &--icon {
+      display: flex;
+      text-align: left;
+      font-size: 1rem;
+      color: $color-3;
+      font-weight: bold;
+      margin: 0px 10px 10px 10px;
+    }
+
+    svg {
+      color: white;
+      background: $color-3;
+      box-shadow: $shadow-1;
+      border-radius: 50%;
+      width: 20px;
+      height: 20px;
+      margin-right: 5px;
+    }
+
+    &--fav {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: right;
+      font-size: 0.8rem;
+      padding-bottom: 10px;
+
+      svg {
+        color: inherit;
+        background: none;
+        box-shadow: none;
+        width: 20px;
+        height: 20px;
+        margin-right: 5px;
+      }
+    }
+  }
+
+  .EstablishmentPicture {
+    width: 100%;
+    height: 300px;
+    margin-top: 10px;
+    object-fit: cover;
+    position: relative;
+    overflow: hidden;
+    border-radius: 10px 10px 0 0;
+    box-shadow: $shadow-2;
+    border-bottom: 1px solid white;
+
+    .picture {
+      width: 100%;
+
+      width: 100%;
+      object-position: center;
+      object-fit: cover;
+      height: 100%;
+    }
+
+    &__icon {
+      top: 0.5rem;
+      width: 100%;
+      padding: 0.5rem;
+      display: flex;
+      position: absolute;
+      justify-content: space-between;
+    }
+
+    &__tag {
+      bottom: 0.5rem;
+      width: 100%;
+      padding: 0.5rem;
+      position: absolute;
+    }
+  }
+
+  .EstablishmentDescription {
+    text-align: left;
+    background-color: $color-white;
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+    border-radius: 10px;
+    padding: 1rem;
+    box-shadow: $shadow-2;
+
+    &__title {
+      font-size: 1.5rem;
+      margin-bottom: 6px;
+    }
+  }
+
+  .EstablishmentContact {
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+    display: flex;
+    justify-content: space-between;
+  }
+}

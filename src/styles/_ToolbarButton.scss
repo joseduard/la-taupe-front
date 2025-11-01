@@ -1,0 +1,25 @@
+.ToolbarButton {
+  cursor: pointer;
+  display: flex;
+  width: 100px;
+  height: 60px;
+  border-radius: 10px;
+  flex-direction: column;
+  font-weight: bold;
+  justify-content: center;
+  align-items: center;
+  transition: 300ms;
+  svg {
+    margin-bottom: 5px;
+    color: $color-4;
+  }
+
+  .content {
+    font-size: 0.8rem;
+  }
+
+  &:hover {
+    color: $color-4;
+    transform: scale(1.1);
+  }
+}

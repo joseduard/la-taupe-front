@@ -1,0 +1,40 @@
+.SearchTab {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  background: $color-2;
+  color: $color-white;
+  margin-bottom: $margin-1;
+  border-radius: $radius-1;
+  box-shadow: $shadow-2;
+
+  &__container {
+    margin-bottom: 1rem;
+    background: white;
+    padding: 10px;
+    border-radius: 0 0 $radius-1 $radius-1;
+    box-shadow: $shadow-2;
+  }
+
+  &__tab {
+    width: 33%;
+    padding: 10px $margin-1;
+    cursor: pointer;
+    font-size: 0.8rem;
+    font-weight: bold;
+    transition: 300ms;
+    text-shadow: $shadow-1;
+    border-radius: $radius-1;
+  }
+  .active {
+    color: $color-white;
+    background: $color-4;
+    transform: scale(1.05);
+  }
+
+  &__tagcontainer {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+  }
+}

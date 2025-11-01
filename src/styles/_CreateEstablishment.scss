@@ -1,0 +1,52 @@
+.CreateEstablishment {
+  padding: 0.3rem;
+  max-width: 800px;
+  margin: 0 auto;
+  text-align: center;
+  min-height: 80vh;
+
+  &__container {
+    background: white;
+    border-radius: 10px;
+    box-shadow: $shadow-2;
+    padding: 10px;
+  }
+
+  &__page-title {
+    font-size: 1.5rem;
+    color: $color-2;
+  }
+
+  &__form {
+    padding: 0 1rem;
+    margin-top: $margin-3;
+
+    &__errors {
+      list-style: inside;
+      text-align: left;
+      margin-bottom: $margin-2;
+    }
+
+    &__input-file {
+      display: none;
+    }
+
+    &__input-file-label {
+      display: inline-block;
+      padding-top: 1.5rem;
+      margin-right: 1rem;
+    }
+
+    &__tag-title {
+      margin-top: $margin-3;
+    }
+  }
+
+  &__photo {
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+
+    object-fit: cover;
+  }
+}

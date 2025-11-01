@@ -1,0 +1,13 @@
+.Map {
+  margin-top: $margin-1;
+  width: 100%;
+  border-radius: $radius-1;
+  overflow: hidden;
+  height: 300px;
+  width: 100%;
+  box-shadow: $shadow-2;
+  div[role='img'] {
+    max-width: none;
+    border-radius: 50%;
+  }
+}

@@ -1,0 +1,49 @@
+.EventAdd {
+  padding: 1rem;
+  max-width: 800px;
+  margin: 0 auto;
+  text-align: center;
+
+  &__role-title {
+    font-size: 1.3rem;
+    color: $color-1;
+    font-weight: bold;
+    margin-bottom: $margin-2;
+  }
+
+  &__page-title {
+    font-size: 1.5rem;
+    color: $color-2;
+    text-transform: capitalize;
+  }
+
+  &__form {
+    padding: 0 1rem;
+    margin-top: $margin-3;
+
+    &__errors {
+      list-style: inside;
+      text-align: left;
+      margin-bottom: $margin-2;
+    }
+
+    &__input-file {
+      display: none;
+    }
+
+    &__input-file-label {
+      display: inline-block;
+      padding-top: 1.5rem;
+      margin-right: 1rem;
+    }
+
+    &__tag-title {
+      margin-top: $margin-3;
+    }
+  }
+
+  &__photo {
+    width: 80%;
+    margin-top: $margin-3;
+  }
+}

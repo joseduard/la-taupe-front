@@ -1,0 +1,13 @@
+.Search {
+  padding: 0.3rem;
+  max-width: 800px;
+  margin: 0 auto;
+  text-align: center;
+
+  &__error {
+    svg {
+      width: 80px;
+      height: 80px;
+    }
+  }
+}

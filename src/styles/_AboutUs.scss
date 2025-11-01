@@ -1,0 +1,126 @@
+.AboutUs {
+  padding: 0.3rem;
+  max-width: 800px;
+  height: 100%;
+  margin: auto;
+  background: white;
+  text-align: center;
+
+  h1 {
+    font-size: 1.5rem;
+    font-weight: bold;
+    padding-top: 1rem;
+  }
+
+  h2 {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: $color-1;
+    padding-top: 1rem;
+    text-align: center;
+    font-family: $font-2;
+  }
+
+  h3 {
+    font-size: 1.5rem;
+    color: $color-2;
+    margin: 1rem 0rem;
+    font-family: $font-2;
+  }
+
+  h4 {
+    font-size: 1rem;
+  }
+
+  p {
+    text-align: justify;
+    color: $color-2;
+    font-size: 1rem;
+    text-shadow: 0px 0px 4px #13161a63;
+    margin-bottom: 1rem;
+    margin-top: 1rem;
+    font-family: $font-1;
+  }
+
+  &__history {
+    max-width: 700px;
+    line-height: 1.5rem;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 4rem;
+    padding-top: 0.5rem;
+    border: 1px solid $color-1;
+    border-radius: 1rem;
+
+    &--description {
+      color: black;
+      font-size: 18px;
+      text-align: justify;
+      margin: 1rem;
+      text-shadow: 0px 0px 20px rgba(0, 0, 0, 0.12);
+      font-family: $font-1;
+    }
+  }
+
+  &__team {
+    height: 100%;
+    margin: auto;
+    margin-top: 2rem;
+
+    &--container {
+      display: flex;
+      flex-direction: row;
+      flex-wrap: wrap;
+      justify-content: space-around;
+      margin-bottom: 2rem;
+    }
+
+    &--member {
+      line-height: 1.5rem;
+      margin-bottom: 5px;
+      width: 30%;
+      height: auto;
+      margin: 5px;
+      border-radius: 0.5rem;
+      padding: 0.5rem;
+    }
+    &--picture {
+      border-radius: 50%;
+      width: 100px;
+      height: 100px;
+      object-fit: cover;
+    }
+  }
+
+  &__project {
+    max-width: 700px;
+    border: 1px solid $color-1;
+    border-radius: 1rem;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    margin-bottom: 1rem;
+    padding: 1rem;
+  }
+
+  &__data {
+    display: flex;
+    justify-content: space-around;
+    align-items: space-between;
+    margin-bottom: 1rem;
+    margin-top: 1rem;
+    font-weight: bold;
+    font-family: $font-2;
+    padding: 1rem;
+
+    &--item {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+
+      align-items: center;
+      text-align: center;
+    }
+  }
+}

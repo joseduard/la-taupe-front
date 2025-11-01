@@ -1,0 +1,71 @@
+.IconButton {
+  z-index: 2;
+  cursor: pointer;
+  display: inline-flex;
+  justify-content: space-between;
+  align-items: center;
+  border-radius: 5px;
+  padding: 5px 10px;
+  margin: 0 5px;
+  max-width: 300px;
+  text-shadow: $shadow-1;
+  box-shadow: $shadow-2;
+  font-family: $font-2;
+
+  svg {
+    display: block;
+    width: 20px;
+    height: 20px;
+    margin-right: 3px;
+  }
+
+  &__label {
+    display: block;
+    font-size: 1rem;
+  }
+}
+
+.color-1 {
+  background: $color-1;
+  color: $color-white;
+  border: 2px solid $color-1;
+
+  &.outline {
+    background: $color-white;
+    color: $color-1;
+    text-shadow: none;
+  }
+}
+.color-2 {
+  background: $color-2;
+  color: $color-white;
+  border: 2px solid $color-2;
+
+  &.outline {
+    background: $color-white;
+    color: $color-2;
+    text-shadow: none;
+  }
+}
+.color-3 {
+  background: $color-3;
+  color: $color-white;
+  border: 2px solid $color-3;
+
+  &.outline {
+    background: $color-white;
+    color: $color-3;
+    text-shadow: none;
+  }
+}
+.color-4 {
+  background: $color-4;
+  color: $color-white;
+  border: 2px solid $color-4;
+
+  &.outline {
+    background: $color-white;
+    color: $color-4;
+    text-shadow: none;
+  }
+}

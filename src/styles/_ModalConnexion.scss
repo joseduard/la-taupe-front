@@ -1,0 +1,70 @@
+.modal {
+  position: absolute;
+  display: flex;
+  left: 0;
+  right: 0;
+  top: 0;
+  bottom: 0;
+  justify-content: center;
+  align-items: center;
+  margin: 0 auto;
+  text-align: center;
+  background-image: url('../assets/background_modal2.jpg');
+  background-size: cover;
+  background-position: center center;
+  color: $color-2;
+
+  &__container {
+    background: rgba(255, 255, 255, 0.65);
+    padding: 1rem;
+    backdrop-filter: blur(10px);
+    border-radius: 10px;
+    margin-bottom: 1rem;
+    box-shadow: $shadow-2;
+
+    a {
+      font-size: 1rem;
+      color: $color-2;
+    }
+
+    &__header {
+      margin-bottom: $margin-3;
+
+      &__logo {
+        max-width: 200px;
+        margin: $margin-1;
+      }
+
+      &__slogan {
+        font-family: $font-2;
+
+        font-size: 1.2rem;
+      }
+    }
+
+    &__form {
+      font-family: $font-2;
+
+      display: flex;
+      flex-direction: column;
+      padding: 1rem;
+      justify-content: space-around;
+      min-height: 375px;
+      font-size: 1.2rem;
+      align-items: center;
+      padding-bottom: 2rem;
+
+      &__errors {
+        max-width: 320px;
+        list-style: inside;
+        text-align: left;
+        margin-bottom: $margin-2;
+      }
+
+      &__button {
+        border-radius: 5px;
+        background: none;
+      }
+    }
+  }
+}

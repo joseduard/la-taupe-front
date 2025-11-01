@@ -1,0 +1,36 @@
+.Home {
+  padding: 0.3rem;
+  max-width: 800px;
+  margin: 0 auto;
+  text-align: center;
+
+  .logo {
+    max-width: 200px;
+    margin: $margin-1;
+  }
+
+  &__localisation {
+    display: flex;
+    text-align: left;
+    margin-top: $margin-2;
+  }
+
+  &__category {
+    font-family: $font-2;
+    font-size: 1.4rem;
+    display: flex;
+    align-items: center;
+    margin-top: $margin-2;
+    background: white;
+    color: $color-3;
+    padding: 10px 0px 5px 10px;
+    border-radius: 10px 10px 0 0;
+
+    svg {
+      width: 30px;
+
+      margin-right: 3px;
+      color: $color-1;
+    }
+  }
+}

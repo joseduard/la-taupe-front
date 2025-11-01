@@ -1,0 +1,12 @@
+.EventsNavigation {
+  cursor: pointer;
+  display: flex;
+  width: 100%;
+  align-self: flex-start;
+  overflow-x: auto;
+  flex: none;
+  background: white;
+  border-radius: 0 0 5px 5px;
+  box-shadow: $shadow-2;
+  padding: 10px;
+}
